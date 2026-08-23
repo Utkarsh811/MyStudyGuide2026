@@ -66,3 +66,27 @@ Agar GitHub par file3.tf hai aur tum:
 git pull origin main
 
 karte ho, toh file3.tf tumhare local working directory mein aa jayegi.
+
+
+Working Directory
+       │
+       │ git add .
+       ↓
+Staging Area
+       │
+       │ git commit
+       ↓
+Local Repository
+       │
+       │ git push
+       ↓
+GitHub
+
+
+* agar staging area sa working directory ma laana ha toh 
+Ek specific file ko staging se hatao
+git restore --staged main.tf
+
+in case of all files
+git restore --staged
+
