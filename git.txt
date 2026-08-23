@@ -1,0 +1,68 @@
+what is origin in git .
+origin simply tumhare remote GitHub repository ka local naam (alias) hai.
+git remote add origin https://github.com/username/myrepo.git
+
+Tum Git ko basically bol rahe ho:
+
+"Is GitHub repository ko local machine par origin naam se yaad rakhna."
+1. git fetch kya karta hai?
+git fetch origin
+
+Matlab:
+
+GitHub se latest changes/commits ki information local Git repository mein download karo, lekin meri current files/branch ko change mat karo.
+
+Example:
+
+GitHub
+  main
+    │
+    │ fetch
+    ↓
+Local Git
+  origin/main  ← updated
+    │
+    ↓
+  main          ← unchanged
+
+Suppose GitHub par kisi ne new file add ki:
+
+GitHub main:
+file1.tf
+file2.tf
+file3.tf   ← new
+
+Tum:
+
+git fetch origin
+
+karoge.
+
+Tumhari working directory mein file3.tf automatically nahi aayegi. Git bas remote branch ki latest information save karega.
+
+2. git pull kya karta hai?
+git pull origin main
+
+Matlab:
+
+GitHub se latest changes lao aur unhe meri current local branch mein integrate bhi karo.
+
+Technically:
+
+git pull = git fetch + git merge
+
+So:
+
+GitHub
+  main
+    │
+    │ pull
+    ↓
+Local branch
+  changes integrated
+
+Agar GitHub par file3.tf hai aur tum:
+
+git pull origin main
+
+karte ho, toh file3.tf tumhare local working directory mein aa jayegi.
