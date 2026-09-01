@@ -90,3 +90,4 @@ git restore --staged main.tf
 in case of all files
 git restore --staged
 
+git branch -m <branch  existing name> <your wish branch name>  renaming the branch name as per to you 
